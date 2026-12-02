@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System splash: full brand art at full brightness (drawable-nodpi,
+     1080x2400, no density scaling). gravity=fill guarantees full-bleed
+     on every screen — no letterbox bars, no black flash, no fade pop
+     when the identical Flutter frame takes over. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="#FF000000" />
+    </item>
+    <item>
+        <bitmap
+            android:gravity="fill"
+            android:src="@drawable/splash_bg" />
+    </item>
+</layer-list>

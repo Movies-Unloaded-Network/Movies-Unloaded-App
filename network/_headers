@@ -1,0 +1,8 @@
+/* Cloudflare Pages headers for the network hub. Screenshots hotlink
+   the app site, so only local CSS/JS/HTML need rules here. */
+/*.css
+  Cache-Control: public, max-age=86400
+/*.js
+  Cache-Control: public, max-age=86400
+/
+  Cache-Control: public, max-age=3600

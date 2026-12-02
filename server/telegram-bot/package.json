@@ -1,0 +1,15 @@
+{
+  "name": "movies-unloaded-bot",
+  "version": "0.2.0",
+  "description": "Controlled-env Telegram admin bot + minimal verify/request API. Holds BOT_TOKEN server-side only. Never embed in APK.",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-telegram-bot-api": "^0.66.0",
+    "better-sqlite3": "^11.5.0"
+  }
+}

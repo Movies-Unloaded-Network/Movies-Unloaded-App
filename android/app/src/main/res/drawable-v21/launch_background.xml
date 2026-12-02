@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System splash: full brand art. On this device the OS exit veil
+     dims it briefly, then it crossfades into the identical Flutter
+     frame at full brightness — a smooth brightening, no black hole. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="#FF000000" />
+    </item>
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash_bg" />
+    </item>
+</layer-list>
